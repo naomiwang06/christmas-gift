@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#17241e"><meta name="description" content="委託聖誕老人告訴你的分享對象，你真正想要的禮物是什麼！">
-<meta property="og:type" content="website"><meta property="og:title" content="聖誕老人要偷偷告訴你一件事......"><meta property="og:description" content="打開看看～我沒有告訴你的那件事"><meta property="og:image" content="https://naomiwang06.github.io/christmas-gift/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="聖誕老人要偷偷告訴你一件事......"><meta property="og:description" content="打開看看～我沒有告訴你的那件事｜made by naomi.do.write"><meta property="og:image" content="https://naomiwang06.github.io/christmas-gift/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <title>聖誕老人 拜託告訴他我想要什麼！</title>
 <style>
 :root{color-scheme:dark;--ink:#f8f1df;--muted:#c7c9bd;--wine:#8e2f36;--gold:#d9b972;--green:#17241e}
@@ -13,7 +13,7 @@
 <body><main class="page"><div class="brand">A little Christmas surprise</div><div class="pine">✦　❄　✦</div><h1 class="title">聖誕老人<br>拜託告訴他我想要什麼！</h1><p class="subtitle">委託聖誕老人告訴你的分享對象，<br>你真正想要的禮物是什麼！</p>
 <section class="card" id="maker"><label class="label" for="giftInput">我最想要的禮物是</label><textarea class="gift" id="giftInput" rows="5" maxlength="150" placeholder="例如：一台拍立得相機" autocomplete="off"></textarea><p class="hint">這段文字會放在分享網址裡，收到連結的人都能看到。</p><button class="primary" id="makeLink">製作我的分享連結</button><div id="shareBox" hidden><div class="share-line"><button class="secondary" id="copyLink">複製連結</button><button class="secondary" id="nativeShare">分享給朋友</button></div><p class="tiny">朋友打開連結後會先看到影片，播完再揭曉禮物。</p></div><div class="status" id="makerStatus" aria-live="polite"></div></section>
 <section class="viewer" id="viewer"><h2 class="intro">聖誕老人收到一份小小心願…</h2><div class="video-wrap"><video id="holidayVideo" playsinline muted preload="metadata" controls poster="assets/christmas-scroll.webp"><source src="assets/santa-workshop-zh.mp4" type="video/mp4">你的瀏覽器目前無法播放這支影片。</video></div><p class="video-note" id="videoNote">影片播放完畢，禮物捲軸就會打開。點影片上的喇叭可開啟聲音。</p><button class="secondary" id="openNow">直接打開禮物捲軸</button><div class="reveal" id="reveal" aria-live="polite"><p class="reveal-kicker">A WISH FROM YOU</p><h2 class="reveal-title">現在你知道了！<br>我想要的禮物是</h2><div class="scroll"><div class="gift-copy" id="giftCopy"></div></div><button class="secondary" id="makeOwn">換我寫一份願望</button></div></section>
-<footer class="seal">Made with a little Christmas magic ✨</footer></main>
+<footer class="seal"><a href="https://www.instagram.com/naomi.do.write/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;padding:8px">made by naomi.do.write</a></footer></main>
 <script>
 const $=s=>document.querySelector(s), input=$('#giftInput'),status=$('#makerStatus'),viewer=$('#viewer'),maker=$('#maker'),video=$('#holidayVideo'),reveal=$('#reveal');
 function shareUrl(gift){const u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('gift',gift);return u.toString()}
